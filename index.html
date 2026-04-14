@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital DNA Matcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Digital DNA Matcher</h1>
+      <p class="subtitle">Enter a DNA sequence to find and highlight patterns</p>
+    </header>
+
+    <section class="controls">
+      <label for="dnaInput">DNA Sequence</label>
+      <textarea id="dnaInput" placeholder="e.g. ATCGGCTAATCG" rows="3"></textarea>
+
+      <label for="patternInput">Pattern to match</label>
+      <input id="patternInput" type="text" placeholder="e.g. ATCG" />
+
+      <div class="buttons">
+        <button id="matchBtn">Match Pattern</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+
+      <div class="stats">
+        <span id="matchCount">Matches 0</span>
+        <span id="similarity">Similarity 0%</span>
+      </div>
+    </section>
+
+    <section class="output">
+      <h2>Result</h2>
+      <pre id="result" class="dna-output"></pre>
+    </section>
+
+    <footer>
+      <small>Made for assignment • Sulai</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
